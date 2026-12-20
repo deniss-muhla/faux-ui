@@ -28,6 +28,8 @@ A dated refactor decision is not implemented reality until the source, specifica
 | 2026-08-01 | Standalone CSS-grid-like extension and public layout contract | Implemented; unreleased                   | [Dossier](refactors/2026-08-01-standalone-grid/README.md), [`@faux-ui/grid`](../packages/grid/README.md) |
 | 2026-08-02 | Cross-agent package Skill packaging                           | Implemented; unreleased                   | [Packaging reference](agent-skill-packaging.md)                                                          |
 
+| 2026-12-20 | Streaming agent-generated UI | Investigation proposed | [Dossier](refactors/2026-12-20-intelligent-ui/README.md) |
+
 ## Refactor dossier convention
 
 Each folder is named `YYYY-MM-DD-topic` so lexical order is chronological. Inside a dossier:
